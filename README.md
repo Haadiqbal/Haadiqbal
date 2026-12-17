@@ -211,6 +211,16 @@ I'm a **Full Stack JavaScript Developer** from **Lahore, Pakistan** with **7+ ye
 
 > At Phaedra Solutions I work full stack on **OnTrack**, building the NestJS microservices and Angular app behind the projects above.
 
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br/>
+
+- **Scrum Fundamentals Certified (SFC)** · SCRUMstudy · Sep 2026
+- **ClickUp Advanced AI Certificate of Completion** · ClickUp · Aug 2026
+- **ClickUp Novice Certificate of Completion** · ClickUp · Aug 2026
+
+</details>
+
 ---
 
 ## 📊 GitHub Activity
