@@ -37,6 +37,8 @@ I'm a **Full Stack JavaScript Developer** from **Lahore, Pakistan** with **7+ ye
 > 💬 **Ask me about:** NestJS, microservices, real-time features and SSO
 >
 > 🌱 **Learning:** deeper JavaScript internals, AI integrations and MCP
+>
+> 🎓 **Education:** BS Computer Science, Superior University, Lahore (2015 – 2019)
 
 ---
 
