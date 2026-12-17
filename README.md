@@ -1,10 +1,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:3178c6&height=220&section=header&text=Haad%20Iqbal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20JavaScript%20Developer%20%E2%80%A2%20Node.js%20%E2%80%A2%20NestJS%20%E2%80%A2%20Angular%20%E2%80%A2%20React&descAlignY=56&descSize=17" width="100%" alt="Header"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7DF1E&center=true&vCenter=true&width=650&lines=Full+Stack+JavaScript+%26+TypeScript+Developer;NestJS+microservices+%E2%80%A2+Angular+%E2%80%A2+React;Real-time+apps+with+Socket.io+%26+Kafka;2%2C500%2B+merged+pull+requests" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7DF1E&center=true&vCenter=true&width=650&lines=Full+Stack+JavaScript+%26+TypeScript+Developer;7%2B+years+shipping+JavaScript+products;NestJS+microservices+%E2%80%A2+Angular+%E2%80%A2+React;Real-time+apps+with+Socket.io+%26+Kafka;2%2C500%2B+merged+pull+requests" alt="Typing SVG"/>
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/haad-iqbal-05a488179/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Haadiqbal"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://api.visitorbadge.io/api/visitors?path=github.com%2FHaadiqbal&label=PROFILE%20VIEWS&labelColor=%23555555&countColor=%233178c6&style=for-the-badge" alt="Profile views"/>
 </p>
@@ -22,7 +23,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack JavaScript Developer** who builds the whole product, from the database and the microservices to the screens people use every day. Most of my work is in **TypeScript**, with **Node.js / NestJS** on the backend and **Angular** and **React** on the frontend.
+I'm a **Full Stack JavaScript Developer** from **Lahore, Pakistan** with **7+ years** of experience, currently a **Senior Software Engineer at Phaedra Solutions**. I build the whole product, from the database and the microservices to the screens people use every day. Most of my work is in **TypeScript**, with **Node.js / NestJS** on the backend and **Angular** and **React** on the frontend.
 
 - ⚙️ **Backend:** NestJS microservices in an Nx monorepo, REST APIs, Sequelize and PostgreSQL
 - 🖥️ **Frontend:** Angular and React apps, maps with Mapbox, dashboards with Chart.js and amCharts
@@ -31,7 +32,7 @@ I'm a **Full Stack JavaScript Developer** who builds the whole product, from the
 - 🔐 **Auth:** single sign-on with Keycloak, JWT and Passport
 - 🤖 **AI:** MCP servers that let AI assistants work with real platform data
 
-> 🔭 **Currently working on:** an event and incident management platform at OnTrack
+> 🔭 **Currently working on:** OnTrack, an event and incident management platform
 >
 > 💬 **Ask me about:** NestJS, microservices, real-time features and SSO
 >
@@ -42,6 +43,7 @@ I'm a **Full Stack JavaScript Developer** who builds the whole product, from the
 ## 🏆 Achievements
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Experience-7%2B%20Years-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="7+ years"/>
   <img src="https://img.shields.io/badge/Merged%20PRs-2%2C500%2B-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="2,500+ merged PRs"/>
   <img src="https://img.shields.io/badge/Commits-4%2C300%2B-3178c6?style=for-the-badge&logo=git&logoColor=white" alt="4,300+ commits"/>
   <img src="https://img.shields.io/badge/PR%20Reviews-1%2C000%2B-8a2be2?style=for-the-badge&logo=github&logoColor=white" alt="1,000+ PR reviews"/>
@@ -201,7 +203,11 @@ I'm a **Full Stack JavaScript Developer** who builds the whole product, from the
 
 | | Role | Company | Period |
 |:-:|---|---|---|
-| 🟦 | **Full Stack JavaScript Developer** | OnTrack | Oct 2024 – Present |
+| 🟦 | **Senior Software Engineer** | Phaedra Solutions | Apr 2021 – Present |
+| 🟨 | **Software Engineer** | Skylinx Technologies | Jul 2020 – Apr 2021 |
+| 🟩 | **Associate Software Engineer** | AWAYR | Jun 2019 – Jul 2020 |
+
+> At Phaedra Solutions I work full stack on **OnTrack**, building the NestJS microservices and Angular app behind the projects above.
 
 ---
 
@@ -215,6 +221,7 @@ I'm a **Full Stack JavaScript Developer** who builds the whole product, from the
 
 <p align="center">
   <b>🤝 Open to collaborating on Node.js, NestJS, Angular and React projects</b><br/>
+  <a href="https://www.linkedin.com/in/haad-iqbal-05a488179/">LinkedIn</a> ·
   <a href="https://github.com/Haadiqbal">GitHub</a>
 </p>
 
